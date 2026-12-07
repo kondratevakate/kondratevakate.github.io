@@ -1,7 +1,7 @@
 ---
 title: "Research Tools"
 permalink: /tools/
-excerpt: "Tools for checking research citations, reviewing reproduction evidence, and benchmarking brain MRI measurements."
+excerpt: "Tools for checking research citations, reviewing reproduction evidence, and comparing AI Scientist systems."
 author_profile: true
 ---
 
@@ -37,12 +37,3 @@ Start with the [index of 47 reproduction attempts](https://github.com/kondrateva
 
 Start with the [review matrix](https://github.com/kondratevakate/ai-scientist/blob/main/survey/synthesis/review-matrix.md) to compare systems, evaluations, and evidence. This is a research index, not an agent you can install. Third-party materials retain their own terms.
 
-## Benchmark brain MRI measurements
-
-**[Brain MRI segmentation reproducibility](https://github.com/kondratevakate/brain-mri-segmentation-midl)** · Manuscript source, figures and [companion analysis code](https://github.com/kondratevakate/brain-mri-segmentation)
-
-Start with the example figure to see how hippocampus and amygdala measurements vary across scanners and pipelines in an illustrative participant. Check the providers' terms before obtaining data or reusing materials.
-
-**[MRI deep learning tools](https://github.com/kondratevakate/mri-deep-learning-tools)** · Curated reference collection · CC BY 4.0 for the collection
-
-Use it to find MRI preprocessing, segmentation and deep-learning tools. Check the license of each linked project separately.
