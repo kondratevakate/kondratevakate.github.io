@@ -1,19 +1,28 @@
 ---
 permalink: /
-title: "About"
-excerpt: "About me"
+title: "Clinical Data Science"
+excerpt: "Translational imaging biomarkers and AI for medical imaging research"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-### Hi there 👋
+**Ekaterina Kondrateva, PhD**  
+**Clinical Data Science · Translational Biomarkers · AI for Medical Imaging Research**
 
-- 🔭 I do computer vision for medical imaging and currently finishing PhD at [Skoltech](https://skoltech.ru/). Check out my [website](https://kondratevakate.github.io) and [LinkedIn](https://www.linkedin.com/in/kondratevakate/) profile for more. 
+I develop and evaluate imaging biomarkers for clinical research. I also build AI systems that help researchers design, run, and verify experiments in medical imaging.
 
-- 💬 Ask me about *brain MRI data*. I'd like to talk about ^^
+I received my PhD from Maastricht University. My [dissertation](https://cris.maastrichtuniversity.nl/en/publications/towards-robust-3d-deep-networks-for-brain-mri-analysis/) examined the robustness of 3D deep learning for brain MRI analysis.
 
-- 👯 I'm looking to collaborate on projects involving **domain adaptation** for medical imaging and **interpratable models**. Check out my [arxiv](https://arxiv.org/search/eess?searchtype=author&query=Kondrateva%2C+E) for our lastest work on medical segmentation and MRI data preprocessing.
+### Translational imaging biomarkers
 
-- 📫 How to reach me: email `kondratevakate` `at` `gmail.com` is fine, for quick reply write in telegram [@katushka2ushka](https://www.t.me/katushka2ushka)
+I study whether MRI-derived measurements remain reliable across scanners and protocols, and how that variability affects their use in clinical research.
+
+### Autoresearch / AI Scientist for Medical Imaging
+
+I’m exploring how research agents can turn a question into a reproducible experiment, work with data under explicit access constraints, and record what the evidence does and does not support.
+
+[AI Scientist evidence map](https://github.com/kondratevakate/ai-scientist) · [Reproduction report evaluation](https://github.com/kondratevakate/repro-judge) · [Citation verification](https://github.com/kondratevakate/bib-verify)
+
+[Publications](/publications/) · [GitHub](https://github.com/kondratevakate) · [LinkedIn](https://www.linkedin.com/in/kondratevakate/)
