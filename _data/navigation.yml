@@ -2,6 +2,8 @@
 main:
   - title: "Publications"
     url: /publications/
+  - title: "Research Tools"
+    url: /tools/
 
   - title: "Talks"
     url: /talks/    
