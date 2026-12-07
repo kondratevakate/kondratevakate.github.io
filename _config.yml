@@ -80,9 +80,9 @@ analytics:
 
 # Site Author
 author:
-  name             : "Ekaterina Kondrateva"
+  name             : "Ekaterina Kondrateva, PhD"
   avatar           : "profile.png"
-  bio              : "ML Researcher | Doctoral Candidate | Computer Vision |"
+  bio              : "Clinical Data Science | Translational Imaging Biomarkers | AI for Medical Imaging Research"
   location         : "Somewhere in Europe"
   employer         :
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
