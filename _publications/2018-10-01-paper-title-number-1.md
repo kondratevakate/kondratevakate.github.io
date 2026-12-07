@@ -1,7 +1,7 @@
 ---
 title: "Voxelwise 3D Convolutional and Recurrent Neural Networks for Epilepsy and Depression Diagnostics from Structural and Functional MRI Data"
 collection: publications
-permalink: https://ieeexplore.ieee.org/abstract/document/8637478/?casa_token=qA7_1Pt94WEAAAAA:b3oRZt4MG2HpSxzHo2-guuvQfqkdXzVXKlOzRxTZb5x7DB6C2m0nHnZln3kFzeYhBDGAEEr0JfFEGS4
+permalink: /publication/2018-10-01-paper-title-number-1
 excerpt: 'This is one of the first works in computer vision for medical imaging in 3D'
 date: 2018-10-01
 venue: 'IEEE International Conference on Data Mining Workshops (ICDM Workshops)'
@@ -10,7 +10,7 @@ citation: 'M. Pominova, A. Artemov, M. Sharaev, E. Kondrateva, A. Bernstein and 
 ---
 This paper is about the number 1. The number 2 is left for future work.
 
-[Download paper here](http://kondratevakate.github.io/files/paper1.pdf)
+[Download paper here](http://kondratevakate.github.io/files/paper1.pdf) · [Publisher version (IEEE Xplore)](https://ieeexplore.ieee.org/abstract/document/8637478/)
 
 Recommended citation: 
 
