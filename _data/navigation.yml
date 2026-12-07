@@ -4,6 +4,8 @@ main:
     url: /publications/
   - title: "Research Tools"
     url: /tools/
+  - title: "Brain MRI"
+    url: /brain-mri/
 
   - title: "Talks"
     url: /talks/    
