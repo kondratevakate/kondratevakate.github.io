@@ -2,7 +2,7 @@
 layout: research
 ---
 <a href="/publications/">All selected publications</a>
-<h1>{{ page.title }}</h1>
+<h1 class="paper-title">{{ page.title }}</h1>
 <p>{{ page.authors | join: ", " }}</p>
 <p class="note">{{ page.venue }} · {{ page.year }}{% if page.volume %} · Vol. {{ page.volume }}{% endif %} · {{ page.first_page }}{% if page.last_page %} to {{ page.last_page }}{% endif %}</p>
 <h2>{{ page.question }}</h2>

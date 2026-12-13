@@ -11,7 +11,7 @@ excerpt: Papers by Ekaterina Kondrateva on MRI measurement error, brain tumour s
 <article{% if paper.figure %} class="featured-paper"{% endif %}>
 <div>
 <span class="note">{{ paper.short }} · {{ paper.year }}</span>
-<h3><a href="{{ paper.url }}">{{ paper.title }}</a></h3>
+<h2 class="paper-title"><a href="{{ paper.url }}">{{ paper.title }}</a></h2>
 <p class="note">{{ paper.authors | join: ", " }}</p>
 <p>{{ paper.excerpt }}</p>
 <div class="links"><a href="{{ paper.source }}">Published article</a><a href="{{ paper.open }}">{{ paper.label }}</a><a href="{{ paper.url }}#citation">BibTeX</a></div>
