@@ -1,5 +1,6 @@
 ---
 layout: paper
+figure: /images/mri-reproducibility-workflow.png
 title: Benchmarking the Reproducibility of Brain Tissue Segmentation Across MRI Scanners
 permalink: /publication/mri-reproducibility/
 year: 2026

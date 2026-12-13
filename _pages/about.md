@@ -1,8 +1,8 @@
 ---
 layout: research
 permalink: /
-title: AI research for MRI calibration and metrology
-excerpt: Kate Kondrateva, PhD, publishes as Ekaterina Kondrateva. Research on brain MRI reproducibility, physical phantoms and magnetic field stability.
+title: AI for scientific research, safety and robustness
+excerpt: Kate Kondrateva, PhD, publishes as Ekaterina Kondrateva. Research on AI agents for science, the reliability of their findings and model robustness.
 redirect_from: [/about/, /about.html]
 ---
 <header class="hero">
@@ -10,9 +10,9 @@ redirect_from: [/about/, /about.html]
 <div>
 <h1>Kate Kondrateva<small>, PhD</small></h1>
 <p class="note">kon-dra-<strong>TEH</strong>-va · Dubai, UAE<br>I publish as Ekaterina Kondrateva.</p>
-<h2>AI research for MRI calibration and metrology</h2>
-<p class="sub">MRI physics, physical phantoms and magnetic field stability</p>
-<p>In our <a href="/publication/mri-reproducibility/">brain MRI study</a>, volume estimates for some small brain regions varied by as much as 7 to 8% even on repeat scans. When a scan suggests a change of 5%, how much comes from the person, the scanner or the software?</p>
+<h2>AI for scientific research, safety and robustness</h2>
+<p class="sub">Research agents, reproducible experiments and model evaluation</p>
+<p>I build and evaluate AI agents that help run scientific experiments. I study when their results can be reproduced, whether their citations support what they claim, and how their conclusions hold up when the data or methods change.</p>
 <div class="links"><a href="mailto:ekaterina.kondrateva@maastrichtuniversity.nl">Email</a><a href="{{ site.author.googlescholar }}">Google Scholar</a><a href="{{ site.author.orcid }}">ORCID</a><a href="https://github.com/kondratevakate">GitHub</a><a href="https://www.linkedin.com/in/kondratevakate/">LinkedIn</a><a href="/cv/">Short CV</a></div>
 </div>
 </header>
@@ -20,24 +20,32 @@ redirect_from: [/about/, /about.html]
 <section class="row">
 <h2>Current research</h2>
 <div>
-<h3>What can a phantom tell us about a brain scan?</h3>
-<p>A phantom is an object with known properties that we can scan repeatedly. I study when a measurement error we see in a phantom can help us estimate the error in a human scan. This is the question behind my research programme, the Distributed Medical Instrument Observatory (DMIO).</p>
-<a href="/brain-mri/">Explore the MRI research and datasets</a>
+<article>
+<h3>AI agents for scientific research</h3>
+<p>Can an agent run a computational experiment and leave enough evidence for someone else to reproduce it? I use <a href="https://github.com/kondratevakate/icml-2026-repro">paper reproduction attempts</a> to compare how agents run experiments and report what happened.</p>
+</article>
+<article>
+<h3>AI safety and robustness</h3>
+<p>How do we catch a confident conclusion when the experiment or citation does not support it? I build tools for <a href="/tools/">checking citations and reviewing reproduction evidence</a>. I am interested in whether those checks still work when the task, dataset or model changes.</p>
+</article>
 </div>
 </section>
 
 <section class="row">
 <h2>Selected work</h2>
 <div>
+<article><span class="note">Ongoing research programme</span>
+<h3><a href="/brain-mri/">MRI reproducibility and calibration</a></h3>
+<p>Brain MRI is where I have studied these measurement questions in practice. In the Distributed Medical Instrument Observatory (DMIO), I ask when physical phantoms can help distinguish changes in the scanner from changes in the person or software.</p></article>
 {% assign papers = site.publications | sort: 'year' | reverse %}
 {% for paper in papers limit:2 %}
-<article><span class="note">{{ paper.short }} · {{ paper.year }}</span>
+<article{% if paper.figure %} class="featured-paper"{% endif %}>
+<div><span class="note">{{ paper.short }} · {{ paper.year }}</span>
 <h3><a href="{{ paper.url }}">{{ paper.question }}</a></h3>
-<p>{{ paper.excerpt }}</p></article>
+<p>{{ paper.excerpt }}</p></div>
+{% if paper.figure %}{% include publication-figure.html paper=paper %}{% endif %}
+</article>
 {% endfor %}
-<article><span class="note">Research software</span>
-<h3><a href="/tools/">How can we check an AI research agent’s work?</a></h3>
-<p>I build tools to flag suspect citations and compare claims in reproduction reports with the experiments researchers recorded.</p></article>
 <a href="/publications/">Browse publications and citations</a>
 </div>
 </section>
@@ -45,8 +53,8 @@ redirect_from: [/about/, /about.html]
 <section class="row" id="contact">
 <h2>Work with me</h2>
 <div>
+<p><strong>Research groups and R&amp;D teams.</strong> I am open to research roles and joint grant proposals on research agents, AI safety and robustness. I can design evaluations, run reproducible experiments and verify which claims the results support.</p>
 <p><strong>Imaging teams and manufacturers.</strong> If you are changing a scanner or protocol, I can help design a study to check which measurements remain comparable before and after the change.</p>
-<p><strong>Research groups and R&amp;D teams.</strong> I am open to research roles and joint grant proposals. I can lead the evaluation of imaging models across sites, from choosing reference measurements to writing reproducible analysis code.</p>
 <p><strong>Standards and regulatory science.</strong> I would like to work with groups defining how to report uncertainty and what evidence is needed to compare MRI biomarkers across scanners.</p>
 <a href="mailto:ekaterina.kondrateva@maastrichtuniversity.nl">ekaterina.kondrateva@maastrichtuniversity.nl</a>
 </div></section>

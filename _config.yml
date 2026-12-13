@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Kate Kondrateva"
 title_separator          : "-"
 name                     : &name "Ekaterina Kondrateva"
-description              : &description "Kate Kondrateva (Ekaterina Kondrateva), PhD. AI research for MRI calibration and metrology in Dubai."
+description              : &description "Kate Kondrateva (Ekaterina Kondrateva), PhD. AI for scientific research, safety and robustness. Based in Dubai."
 url                      : https://kondratevakate.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "kondratevakate/kondratevakate.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Kate Kondrateva, PhD"
   avatar           : "kate-kondrateva.jpg"
-  bio              : "AI research for MRI calibration and metrology"
+  bio              : "AI for scientific research, safety and robustness"
   location         : "Dubai, UAE"
   employer         :
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"

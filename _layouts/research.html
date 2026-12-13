@@ -8,6 +8,7 @@
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <meta property="og:title" content="{{ page.title | escape }} | {{ site.title }}">
 <meta property="og:image" content="{{ site.author.avatar | prepend: '/images/' | absolute_url }}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:wght@400&amp;display=swap">
 <link rel="stylesheet" href="/assets/css/research.css">
 {% if page.url == '/' %}
 <script type="application/ld+json">
@@ -22,7 +23,7 @@
 <body>
 <nav aria-label="Main">
 <a href="/">Kate Kondrateva</a>
-{% for item in site.data.navigation.main %}<a href="{{ item.url }}">{{ item.title }}</a>{% endfor %}
+{% for item in site.data.navigation.main %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
 <a href="/#contact">Contact</a>
 </nav>
 <main>{{ content }}</main>

@@ -3,7 +3,7 @@ layout: research
 title: Short academic CV
 permalink: /cv/
 redirect_from: [/resume]
-excerpt: Kate Kondrateva, PhD. Medical imaging, model evaluation and MRI measurement reproducibility.
+excerpt: Kate Kondrateva, PhD. AI for scientific research, safety and robustness. Medical imaging and MRI reproducibility.
 ---
 # Kate Kondrateva, PhD
 
@@ -15,8 +15,8 @@ PhD, Maastricht University. [Towards Robust 3D Deep Networks for Brain MRI Analy
 
 ## Research experience
 
-I design studies of [brain MRI reproducibility](/publication/mri-reproducibility/) and test how [preprocessing choices affect tumour segmentation](/publication/mri-preprocessing/). My current work focuses on physical references for MRI calibration.
+My current research focuses on AI agents for science, AI safety and robustness. I build [research software](/tools/) to check bibliographies and evaluate the evidence behind AI reproduction reports.
 
-I also build [research software](/tools/) for checking bibliographies and examining evidence in AI reproduction reports.
+In medical imaging, I design studies of [brain MRI reproducibility](/publication/mri-reproducibility/) and test how [preprocessing choices affect tumour segmentation](/publication/mri-preprocessing/). I also study physical references for MRI calibration through DMIO.
 
 [Selected publications](/publications/) · [ORCID]({{ site.author.orcid }}) · [Contact](/#contact)
