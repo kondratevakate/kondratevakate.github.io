@@ -3,17 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title | escape }} | {{ site.title }}</title>
-<meta name="description" content="{{ page.excerpt | escape }}">
-<link rel="canonical" href="{{ page.url | absolute_url }}">
-<meta property="og:title" content="{{ page.title | escape }} | {{ site.title }}">
+{% assign default_title = page.title | append: " | " | append: site.title %}
+{% assign page_title = page.seo_title | default: default_title %}
+{% assign page_url = page.url | absolute_url %}
+{% assign page_description = page.excerpt | strip_html | normalize_whitespace %}
+<title>{{ page_title | escape }}</title>
+<meta name="description" content="{{ page_description | escape }}">
+<link rel="canonical" href="{{ page_url }}">
+<meta property="og:title" content="{{ page_title | escape }}">
+<meta property="og:description" content="{{ page_description | escape }}">
+<meta property="og:url" content="{{ page_url }}">
 <meta property="og:image" content="{{ site.author.avatar | prepend: '/images/' | absolute_url }}">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:wght@400&amp;display=swap">
 <link rel="stylesheet" href="/assets/css/research.css">
 {% if page.url == '/' %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{
-"@type":"Person","name":"Kate Kondrateva","alternateName":"Ekaterina Kondrateva",
+"@type":"Person","@id":{{ "/#kate-kondrateva" | absolute_url | jsonify }},
+"name":"Kate Kondrateva","alternateName":"Ekaterina Kondrateva",
+"description":{{ page_description | jsonify }},
 "knowsAbout":["AI research agents","Automated scientific research","AI safety","Model robustness","Reproducibility of scientific experiments","MRI reproducibility"],
 "url":{{ site.url | jsonify }},"image":{{ site.author.avatar | prepend: '/images/' | absolute_url | jsonify }},
 "sameAs":[{{ site.author.orcid | jsonify }},{{ site.author.googlescholar | jsonify }},"https://github.com/kondratevakate","https://www.linkedin.com/in/kondratevakate/"]}}

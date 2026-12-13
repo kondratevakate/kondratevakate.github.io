@@ -2,7 +2,8 @@
 layout: research
 permalink: /
 title: AI for scientific research, safety and robustness
-excerpt: Kate Kondrateva, PhD, publishes as Ekaterina Kondrateva. Research on AI agents for science, the reliability of their findings and model robustness.
+seo_title: Kate Kondrateva (Ekaterina Kondrateva) | AI Research Agents and Robustness
+excerpt: Kate Kondrateva studies AI agents for science, experiment reproducibility, citation verification and model robustness. She publishes as Ekaterina Kondrateva.
 redirect_from: [/about/, /about.html]
 ---
 <header class="hero">
@@ -22,7 +23,7 @@ redirect_from: [/about/, /about.html]
 <div>
 <article>
 <h3>AI agents for scientific research</h3>
-<p>Can an agent run a computational experiment and leave enough evidence for someone else to reproduce it? My <a href="/tools/#inspect-agentic-reproduction-attempts">ICML 2026 reproduction audit</a> indexes 47 attempts and examines the evidence behind their reported outcomes.</p>
+<p>Can an agent run a computational experiment and leave enough evidence for someone else to reproduce it? My <a href="/research/icml-2026-reproduction-audit/">ICML 2026 project</a> includes 47 reproduction records and an audit of how agents’ verdicts were assessed.</p>
 </article>
 <article>
 <h3>AI safety and robustness</h3>
@@ -53,7 +54,7 @@ redirect_from: [/about/, /about.html]
 <section class="row" id="contact">
 <h2>Work with me</h2>
 <div>
-<p><strong>Research groups and R&amp;D teams.</strong> I am open to research roles and joint grant proposals on research agents, AI safety and robustness. I can design evaluations, run reproducible experiments and verify which claims the results support.</p>
+<p><strong>Research groups and R&amp;D teams.</strong> I would like to hear from people studying how AI agents run experiments and decide what counts as evidence. I am open to research roles and joint grant proposals. If you are working on a related question, send me a paper, a dataset or an evaluation you are designing.</p>
 <p><strong>Imaging teams and manufacturers.</strong> If you are changing a scanner or protocol, I can help design a study to check which measurements remain comparable before and after the change.</p>
 <p><strong>Standards and regulatory science.</strong> I would like to work with groups defining how to report uncertainty and what evidence is needed to compare MRI biomarkers across scanners.</p>
 <a href="mailto:ekaterina.kondrateva@maastrichtuniversity.nl">ekaterina.kondrateva@maastrichtuniversity.nl</a>
