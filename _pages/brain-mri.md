@@ -2,8 +2,10 @@
 title: "Brain MRI Research"
 permalink: /brain-mri/
 excerpt: "Brain MRI benchmarks, code, and dataset indexes for reproducible segmentation, imaging biomarkers, and cross-site validation."
-author_profile: true
+layout: research
 ---
+
+# {{ page.title }}
 
 How much of a change on a brain scan reflects biology, and how much reflects the scanner or analysis pipeline? This collection brings together my work on that question and resources for studying it.
 

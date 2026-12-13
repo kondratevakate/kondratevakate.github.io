@@ -1,0 +1,26 @@
+---
+layout: research
+---
+<a href="/publications/">All selected publications</a>
+<h1>{{ page.title }}</h1>
+<p>{{ page.authors | join: ", " }}</p>
+<p class="note">{{ page.venue }} · {{ page.year }}{% if page.volume %} · Vol. {{ page.volume }}{% endif %} · {{ page.first_page }}{% if page.last_page %} to {{ page.last_page }}{% endif %}</p>
+<h2>{{ page.question }}</h2>
+<p>{{ page.excerpt }}</p>
+{{ content }}
+<div class="links">
+<a href="{{ page.source }}">Published article</a>
+<a href="{{ page.open }}">{{ page.label }}</a>
+{% if page.code %}<a href="{{ page.code }}">Code</a>{% endif %}
+</div>
+<h2 id="citation">BibTeX</h2>
+<pre>@{% if page.journal %}article{% else %}inproceedings{% endif %}{{ '{' }}{{ page.key }},
+  title = &#123;&#123;{{ page.title }}&#125;&#125;,
+  author = {{ '{' }}{{ page.authors | join: " and " }}},
+  year = {{ '{' }}{{ page.year }}},
+  {% if page.journal %}journal{% else %}booktitle{% endif %} = {{ '{' }}{{ page.venue }}},
+  {% if page.volume %}volume = {{ '{' }}{{ page.volume }}},
+  {% endif %}pages = {{ '{' }}{{ page.first_page }}{% if page.last_page %}--{{ page.last_page }}{% endif %}},
+  {% if page.doi %}doi = {{ '{' }}{{ page.doi }}},
+  {% endif %}url = {{ '{' }}{{ page.source }}}
+}</pre>

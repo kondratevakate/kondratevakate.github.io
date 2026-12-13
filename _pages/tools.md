@@ -2,8 +2,10 @@
 title: "Research Tools"
 permalink: /tools/
 excerpt: "Tools for checking research citations, reviewing reproduction evidence, and comparing AI Scientist systems."
-author_profile: true
+layout: research
 ---
+
+# {{ page.title }}
 
 Start with the task you need to do. The repositories below include tools you can run, research artifacts you can inspect, and reference collections. They are not clinical decision-support tools.
 

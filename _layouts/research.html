@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} | {{ site.title }}</title>
+<meta name="description" content="{{ page.excerpt | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ page.title | escape }} | {{ site.title }}">
+<meta property="og:image" content="{{ site.author.avatar | prepend: '/images/' | absolute_url }}">
+<link rel="stylesheet" href="/assets/css/research.css">
+{% if page.url == '/' %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{
+"@type":"Person","name":"Kate Kondrateva","alternateName":"Ekaterina Kondrateva",
+"url":{{ site.url | jsonify }},"image":{{ site.author.avatar | prepend: '/images/' | absolute_url | jsonify }},
+"sameAs":[{{ site.author.orcid | jsonify }},{{ site.author.googlescholar | jsonify }},"https://github.com/kondratevakate","https://www.linkedin.com/in/kondratevakate/"]}}
+</script>
+{% endif %}
+{% if page.authors %}{% include citation.html %}{% endif %}
+</head>
+<body>
+<nav aria-label="Main">
+<a href="/">Kate Kondrateva</a>
+{% for item in site.data.navigation.main %}<a href="{{ item.url }}">{{ item.title }}</a>{% endfor %}
+<a href="/#contact">Contact</a>
+</nav>
+<main>{{ content }}</main>
+<footer>Kate Kondrateva, PhD · Dubai, UAE · <a href="/cv/">Academic profile</a></footer>
+</body></html>

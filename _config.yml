@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Ekaterina Kondrateva"
+title                    : "Kate Kondrateva"
 title_separator          : "-"
 name                     : &name "Ekaterina Kondrateva"
-description              : &description "personal description"
+description              : &description "Kate Kondrateva (Ekaterina Kondrateva), PhD. AI research for MRI calibration and metrology in Dubai."
 url                      : https://kondratevakate.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "kondratevakate/kondratevakate.github.io"
@@ -80,13 +80,13 @@ analytics:
 
 # Site Author
 author:
-  name             : "Ekaterina Kondrateva, PhD"
-  avatar           : "profile.png"
-  bio              : "Clinical Data Science | Translational Imaging Biomarkers | AI for Medical Imaging Research"
-  location         : "Somewhere in Europe"
+  name             : "Kate Kondrateva, PhD"
+  avatar           : "kate-kondrateva.jpg"
+  bio              : "AI research for MRI calibration and metrology"
+  location         : "Dubai, UAE"
   employer         :
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  googlescholar    : "https://scholar.google.com/citations?hl=ru&user=qlmVoMQAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?hl=en&user=qlmVoMQAAAAJ"
   email            :
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -96,20 +96,20 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "https://github.com/kondratevakate"
+  github           : "kondratevakate"
   google_plus      :
   keybase          :
-  instagram        : "https://instagram.com/katushka2ushka"
+  instagram        : null
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         :
-  orcid            : "https://orcid.org/my-orcid?orcid=0000-0003-3623-6106"
+  linkedin         : "kondratevakate"
+  orcid            : "https://orcid.org/0000-0003-3623-6106"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "https://twitter.com/katushka2ushka"
+  twitter          : null
   vine             :
   weibo            :
   xing             :
