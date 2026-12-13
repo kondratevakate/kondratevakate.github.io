@@ -12,8 +12,8 @@ redirect_from: [/about/, /about.html]
 <p class="note">kon-dra-<strong>TEH</strong>-va · Dubai, UAE<br>I publish as Ekaterina Kondrateva.</p>
 <h2>AI for scientific research, safety and robustness</h2>
 <p class="sub">Research agents, reproducible experiments and model evaluation</p>
-<p>I build and evaluate AI agents that help run scientific experiments. I study when their results can be reproduced, whether their citations support what they claim, and how their conclusions hold up when the data or methods change.</p>
-<div class="links"><a href="mailto:ekaterina.kondrateva@maastrichtuniversity.nl">Email</a><a href="{{ site.author.googlescholar }}">Google Scholar</a><a href="{{ site.author.orcid }}">ORCID</a><a href="https://github.com/kondratevakate">GitHub</a><a href="https://www.linkedin.com/in/kondratevakate/">LinkedIn</a><a href="/cv/">Short CV</a></div>
+<p>I build and evaluate AI agents for scientific research. I study whether agents can reproduce published experiments, whether their citations support their conclusions, and how reliable those conclusions are when the data or methods change.</p>
+<div class="links"><a href="mailto:ekaterina.kondrateva@maastrichtuniversity.nl">Email</a><a href="{{ site.author.googlescholar }}">Google Scholar</a><a href="{{ site.author.orcid }}">ORCID</a><a href="https://github.com/kondratevakate">GitHub</a><a href="https://www.linkedin.com/in/kondratevakate/">LinkedIn</a><a href="/cv/">Short CV</a><a href="#contact">Work with me</a></div>
 </div>
 </header>
 
@@ -22,7 +22,7 @@ redirect_from: [/about/, /about.html]
 <div>
 <article>
 <h3>AI agents for scientific research</h3>
-<p>Can an agent run a computational experiment and leave enough evidence for someone else to reproduce it? I use <a href="https://github.com/kondratevakate/icml-2026-repro">paper reproduction attempts</a> to compare how agents run experiments and report what happened.</p>
+<p>Can an agent run a computational experiment and leave enough evidence for someone else to reproduce it? My <a href="/tools/#inspect-agentic-reproduction-attempts">ICML 2026 reproduction audit</a> indexes 47 attempts and examines the evidence behind their reported outcomes.</p>
 </article>
 <article>
 <h3>AI safety and robustness</h3>
