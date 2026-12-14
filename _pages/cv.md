@@ -11,7 +11,7 @@ Dubai, UAE · Publishing as Ekaterina Kondrateva · [LinkedIn](https://www.linke
 
 ## Education
 
-PhD, Maastricht University. [Towards Robust 3D Deep Networks for Brain MRI Analysis](https://cris.maastrichtuniversity.nl/en/publications/towards-robust-3d-deep-networks-for-brain-mri-analysis/).
+PhD, Maastricht University, 2026. [Towards Robust 3D Deep Networks for Brain MRI Analysis](/publication/brain-mri-thesis/).
 
 ## Research experience
 

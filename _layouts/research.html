@@ -24,7 +24,19 @@
 "description":{{ page_description | jsonify }},
 "knowsAbout":["AI research agents","Automated scientific research","AI safety","Model robustness","Reproducibility of scientific experiments","MRI reproducibility"],
 "url":{{ site.url | jsonify }},"image":{{ site.author.avatar | prepend: '/images/' | absolute_url | jsonify }},
-"sameAs":[{{ site.author.orcid | jsonify }},{{ site.author.googlescholar | jsonify }},"https://github.com/kondratevakate","https://www.linkedin.com/in/kondratevakate/"]}}
+"sameAs":[{{ site.author.orcid | jsonify }},"https://github.com/kondratevakate","https://www.linkedin.com/in/kondratevakate/"]}}
+</script>
+{% endif %}
+{% if page.thesis %}
+<meta name="citation_title" content="{{ page.title | escape }}">
+<meta name="citation_author" content="Ekaterina Kondrateva">
+<meta name="citation_publication_date" content="2026/12/01">
+<meta name="citation_dissertation_institution" content="Maastricht University">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Thesis","name":{{ page.title | jsonify }},
+"author":{"@type":"Person","@id":{{ "/#kate-kondrateva" | absolute_url | jsonify }},"name":"Ekaterina Kondrateva"},
+"datePublished":"2026-12-01","publisher":{"@type":"CollegeOrUniversity","name":"Maastricht University"},
+"url":{{ page_url | jsonify }},"sameAs":{{ page.source | jsonify }},"description":{{ page_description | jsonify }}}
 </script>
 {% endif %}
 {% if page.authors %}{% include citation.html %}{% endif %}

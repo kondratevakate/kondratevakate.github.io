@@ -9,6 +9,8 @@ layout: research
 
 How much of a change on a brain scan reflects biology, and how much reflects the scanner or analysis pipeline? This collection brings together my work on that question and resources for studying it.
 
+My [doctoral thesis on robust 3D networks](/publication/brain-mri-thesis/) gives an overview of this research.
+
 ## Segmentation and biomarker reliability
 
 - **Brain tissue segmentation across scanners.** Start with the [MIDL 2026 paper](https://proceedings.mlr.press/v315/kondrateva26a.html), then see the [manuscript and figures](https://github.com/kondratevakate/brain-mri-segmentation-midl) and [companion analysis code](https://github.com/kondratevakate/brain-mri-segmentation). No explicit code license was found in the companion repository. The JMLR/MIDL template notice does not license the research materials.

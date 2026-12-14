@@ -86,7 +86,7 @@ author:
   location         : "Dubai, UAE"
   employer         :
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  googlescholar    : "https://scholar.google.com/citations?hl=en&user=qlmVoMQAAAAJ"
+  scholar_search   : "https://scholar.google.com/scholar?q=author%3A%22Ekaterina+Kondrateva%22+MRI"
   email            :
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -123,6 +123,8 @@ include:
   - _pages
   - files
 exclude:
+  - markdown_generator
+  - talkmap
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -191,6 +193,10 @@ collections:
 
 # Defaults
 defaults:
+  - scope:
+      path: "google6a76676caffa79cf.html"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""

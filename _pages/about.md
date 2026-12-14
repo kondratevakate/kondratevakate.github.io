@@ -14,7 +14,7 @@ redirect_from: [/about/, /about.html]
 <h2>AI for scientific research, safety and robustness</h2>
 <p class="sub">Research agents, reproducible experiments and model evaluation</p>
 <p>I build and evaluate AI agents for scientific research. I study whether agents can reproduce published experiments, whether their citations support their conclusions, and how reliable those conclusions are when the data or methods change.</p>
-<div class="links"><a href="mailto:ekaterina.kondrateva@maastrichtuniversity.nl">Email</a><a href="{{ site.author.googlescholar }}">Google Scholar</a><a href="{{ site.author.orcid }}">ORCID</a><a href="https://github.com/kondratevakate">GitHub</a><a href="https://www.linkedin.com/in/kondratevakate/">LinkedIn</a><a href="/cv/">Short CV</a><a href="#contact">Work with me</a></div>
+<div class="links"><a href="mailto:ekaterina.kondrateva@maastrichtuniversity.nl">Email</a><a href="{{ site.author.scholar_search }}">Search Google Scholar</a><a href="{{ site.author.orcid }}">ORCID</a><a href="https://github.com/kondratevakate">GitHub</a><a href="https://www.linkedin.com/in/kondratevakate/">LinkedIn</a><a href="/cv/">Short CV</a><a href="#contact">Work with me</a></div>
 </div>
 </header>
 
