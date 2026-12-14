@@ -1,59 +1,22 @@
 ---
-layout: archive
-title: "CV"
+layout: research
+title: Short academic CV
 permalink: /cv/
-author_profile: true
-redirect_from:
-  - /resume
+redirect_from: [/resume]
+excerpt: Kate Kondrateva, PhD. AI for scientific research, safety and robustness. Medical imaging and MRI reproducibility.
 ---
+# Kate Kondrateva, PhD
 
-{% include base_path %}
+Dubai, UAE · Publishing as Ekaterina Kondrateva · [LinkedIn](https://www.linkedin.com/in/kondratevakate/)
 
-Education
-======
-* B.S. in GitHub, Bauman Moscow State University, 2016
-* M.S. in Jekyll, GitHub University, 2014
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
+## Education
 
-Work experience
-======
-* Summer 2015: Research Assistant
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+PhD, Maastricht University. [Towards Robust 3D Deep Networks for Brain MRI Analysis](https://cris.maastrichtuniversity.nl/en/publications/towards-robust-3d-deep-networks-for-brain-mri-analysis/).
 
-* Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Research experience
 
-Publications
-======
-  <ul>{% for post in site.publications %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+My current research focuses on AI agents for science, AI safety and robustness. I build [research software](/tools/) to check bibliographies and evaluate the evidence behind AI reproduction reports.
+
+In medical imaging, I design studies of [brain MRI reproducibility](/publication/mri-reproducibility/) and test how [preprocessing choices affect tumour segmentation](/publication/mri-preprocessing/). I also study physical references for MRI calibration through DMIO.
+
+[Selected publications](/publications/) · [ORCID]({{ site.author.orcid }}) · [Contact](/#contact)

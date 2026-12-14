@@ -2,8 +2,10 @@
 title: "Research Tools"
 permalink: /tools/
 excerpt: "Tools for checking research citations, reviewing reproduction evidence, and comparing AI Scientist systems."
-author_profile: true
+layout: research
 ---
+
+# {{ page.title }}
 
 Start with the task you need to do. The repositories below include tools you can run, research artifacts you can inspect, and reference collections. They are not clinical decision-support tools.
 
@@ -29,7 +31,7 @@ Given a logbook and a list of claims, it produces a text-based assessment of the
 
 **[ICML 2026 reproduction audit](https://github.com/kondratevakate/icml-2026-repro)** · Research artifacts · MIT code, CC BY 4.0 project text and aggregate results
 
-Start with the [index of 47 reproduction attempts](https://github.com/kondratevakate/icml-2026-repro/blob/master/reproductions/INDEX.md). Use the verdict audit to inspect how reported outcomes were evaluated. Follow the individual project terms for third-party material.
+The [project overview](/research/icml-2026-reproduction-audit/) explains what the reproduction logs and verdict audit can tell you. To browse individual runs, see the [index of 47 reproduction attempts](https://github.com/kondratevakate/icml-2026-repro/blob/master/reproductions/INDEX.md). Use the verdict audit to inspect how reported outcomes were evaluated. Follow the individual project terms for third-party material.
 
 ## Find AI Scientist systems and benchmarks
 
